@@ -51,7 +51,7 @@ export const VpkReplacementSection = ({
         multiple: hasMultipleVpks,
         filters: [
           {
-            name: "VPK Files",
+            name: "VPK 파일",
             extensions: ["vpk"],
           },
         ],

@@ -12,9 +12,9 @@ const CATEGORY_CONFIG: Record<
     variant: "default" | "destructive" | "secondary";
   }
 > = {
-  maintenance: { icon: WrenchIcon, label: "Maintenance", variant: "default" },
-  downtime: { icon: WarningIcon, label: "Downtime", variant: "destructive" },
-  info: { icon: InfoIcon, label: "Info", variant: "secondary" },
+  maintenance: { icon: WrenchIcon, label: "점검", variant: "default" },
+  downtime: { icon: WarningIcon, label: "서비스 중단", variant: "destructive" },
+  info: { icon: InfoIcon, label: "안내", variant: "secondary" },
 };
 
 const DEFAULT_CATEGORY = CATEGORY_CONFIG.info;

@@ -260,10 +260,10 @@ const Inner = React.forwardRef<ModMetadataFormHandle, ModMetadataFormProps>(
               type='file'
             />
             <Button onClick={() => fileRef.current?.click()} type='button'>
-              Choose image
+              이미지 선택
             </Button>
             <Button onClick={clearImage} type='button' variant='secondary'>
-              Use default
+              기본 이미지 사용
             </Button>
           </div>
         </div>
@@ -275,7 +275,7 @@ const Inner = React.forwardRef<ModMetadataFormHandle, ModMetadataFormProps>(
             name='name'
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Name *</FormLabel>
+                <FormLabel>이름 *</FormLabel>
                 <FormControl>
                   <Input
                     placeholder={t("modForm.modNamePlaceholder")}
@@ -292,7 +292,7 @@ const Inner = React.forwardRef<ModMetadataFormHandle, ModMetadataFormProps>(
               name='author'
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Author</FormLabel>
+                  <FormLabel>제작자</FormLabel>
                   <FormControl>
                     <Input
                       placeholder={t("modForm.authorPlaceholder")}
@@ -308,7 +308,7 @@ const Inner = React.forwardRef<ModMetadataFormHandle, ModMetadataFormProps>(
               name='link'
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Link</FormLabel>
+                  <FormLabel>링크</FormLabel>
                   <FormControl>
                     <Input
                       placeholder={t("ui.placeholders.websiteUrl")}
@@ -326,7 +326,7 @@ const Inner = React.forwardRef<ModMetadataFormHandle, ModMetadataFormProps>(
             name='description'
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Description</FormLabel>
+                <FormLabel>설명</FormLabel>
                 <FormControl>
                   <textarea
                     className='w-full rounded-md border bg-background px-3 py-2 text-sm outline-none ring-0 focus-visible:ring-2 focus-visible:ring-ring'

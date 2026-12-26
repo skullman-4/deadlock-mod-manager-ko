@@ -38,6 +38,7 @@ import {
   useReadInterchangeSource,
   useRunInterchangeImport,
 } from "@/hooks/use-mod-interchange";
+import { getModCategoryDisplayName } from "@/lib/constants";
 import { getErrorMessage } from "@/lib/errors";
 import {
   type IdentifyResult,
@@ -430,7 +431,9 @@ export const ImportWizardDialog = ({
                               count: mod.files.length,
                             })}
                             , {formatSize(entrySize(mod))}
-                            {mod.category ? `, ${mod.category}` : ""}
+                            {mod.category
+                              ? `, ${getModCategoryDisplayName(mod.category)}`
+                              : ""}
                           </p>
                         </div>
                         <div className='flex shrink-0 gap-1'>

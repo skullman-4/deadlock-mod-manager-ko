@@ -55,15 +55,15 @@ export function ThemeSwitcher({ descriptionId }: { descriptionId?: string }) {
       <DropdownMenuContent align='end'>
         <DropdownMenuItem onClick={() => setTheme("light")}>
           <Sun className='mr-2 h-4 w-4' />
-          <span>Light</span>
+          <span>밝게</span>
         </DropdownMenuItem>
         <DropdownMenuItem onClick={() => setTheme("dark")}>
           <Moon className='mr-2 h-4 w-4' />
-          <span>Dark</span>
+          <span>어둡게</span>
         </DropdownMenuItem>
         <DropdownMenuItem onClick={() => setTheme("system")}>
           <Monitor className='mr-2 h-4 w-4' />
-          <span>System</span>
+          <span>시스템</span>
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>

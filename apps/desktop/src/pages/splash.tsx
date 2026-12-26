@@ -26,7 +26,7 @@ const Splash = () => {
             <div className='flex flex-col items-center gap-1'>
               <span className='flex flex-wrap items-center justify-center gap-1.5 font-medium font-mono'>
                 <span>
-                  Version {getDisplaySemver(version)}
+                  버전 {getDisplaySemver(version)}
                   {isNightlyBuildVersion(version) ? (
                     <Badge
                       className='ml-2 h-4 px-1.5 py-0 align-middle font-medium text-[10px]'

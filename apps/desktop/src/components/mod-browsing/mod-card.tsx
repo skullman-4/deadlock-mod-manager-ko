@@ -237,7 +237,7 @@ const ModCard = memo((props: ModCardProps) => {
                 <div className='flex items-center gap-1.5 text-muted-foreground text-xs'>
                   <CalendarIcon className='h-3 w-3 flex-shrink-0' />
                   <span title={format(new Date(mod.remoteUpdatedAt), "PPP")}>
-                    {format(new Date(mod.remoteUpdatedAt), "MMM d, yyyy")}
+                    {format(new Date(mod.remoteUpdatedAt), "PP")}
                   </span>
                 </div>
               </div>

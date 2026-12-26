@@ -61,10 +61,10 @@ class OIDCListenerManager {
       await setTokens(tokenResponse);
       queryClient.invalidateQueries({ queryKey: ["oidc-session"] });
       queryClient.invalidateQueries({ queryKey: ["feature-flags"] });
-      toast.success("Successfully logged in!");
+      toast.success("로그인했습니다!");
     } catch (error) {
       logger.withError(error).error("Failed to exchange code for tokens");
-      toast.error("Failed to complete login");
+      toast.error("로그인하지 못했습니다");
     } finally {
       this.exchangeInProgress = false;
     }

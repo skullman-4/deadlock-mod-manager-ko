@@ -50,7 +50,7 @@ export const ModAudioPreview = ({
       <CardHeader>
         <CardTitle className='flex items-center gap-2'>
           <Volume2 className='h-5 w-5' />
-          Audio Preview
+          오디오 미리 듣기
         </CardTitle>
       </CardHeader>
       <CardContent>

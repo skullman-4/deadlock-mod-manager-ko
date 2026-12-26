@@ -15,9 +15,9 @@ export const IdentifiedAddonsTab = ({
     return (
       <div className='flex flex-col items-center justify-center py-12 text-center'>
         <Search className='w-12 h-12 text-muted-foreground/50 mb-4' />
-        <p className='text-muted-foreground'>No mods were identified</p>
+        <p className='text-muted-foreground'>확인된 모드가 없습니다</p>
         <p className='text-sm text-muted-foreground/70 mt-1'>
-          These addons might be custom or not in our database
+          직접 만든 애드온이거나 데이터베이스에 없는 애드온일 수 있습니다
         </p>
       </div>
     );
@@ -29,11 +29,9 @@ export const IdentifiedAddonsTab = ({
         <div className='flex items-start gap-2'>
           <CheckCircle className='w-4 h-4 text-green-600 dark:text-green-400 shrink-0 mt-0.5' />
           <div className='text-xs text-green-800 dark:text-green-200'>
-            <p className='font-medium mb-1'>Automatically Added</p>
+            <p className='font-medium mb-1'>자동으로 추가됨</p>
             <p>
-              These mods were recognized from our database and have been
-              automatically added to your library with their correct information
-              and marked as installed.
+              데이터베이스에서 확인된 모드입니다. 올바른 정보와 함께 라이브러리에 자동으로 추가하고 설치됨으로 표시했습니다.
             </p>
           </div>
         </div>

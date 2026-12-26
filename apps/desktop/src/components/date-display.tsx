@@ -11,7 +11,7 @@ export const DateDisplay = ({
   date,
   prefix,
   inverse = false,
-  dateFormat = "dd-MM-yyyy HH:mm",
+  dateFormat = "yyyy-MM-dd HH:mm",
   className,
 }: {
   date: Date | undefined | null;

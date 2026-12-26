@@ -194,7 +194,7 @@ export const NSFWBlur = ({
                 )}
                 onClick={handleToggle}>
                 <Eye className='h-3.5 w-3.5 transition-transform duration-300 group-hover:scale-110' />
-                Show
+                표시
               </button>
             )}
           </div>
@@ -211,7 +211,7 @@ export const NSFWBlur = ({
             )}
             onClick={handleToggle}>
             <EyeOff className='h-3.5 w-3.5 transition-transform duration-300 group-hover:scale-110' />
-            Hide
+            숨기기
           </button>
         </div>
       )}

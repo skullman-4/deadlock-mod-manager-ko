@@ -179,7 +179,7 @@ const SettingCard = ({
       <div className='flex flex-row items-center justify-between gap-4 rounded-md border border-border/30 bg-background/40 px-4 py-3 transition-colors hover:bg-muted/30'>
         <div className='flex min-w-0 flex-col gap-1'>
           <h3 className='font-bold text-sm'>
-            {setting.description} {custom && <Badge>Custom</Badge>}{" "}
+            {setting.description} {custom && <Badge>사용자 지정</Badge>}{" "}
             {isOutdated && <OutdatedConvarBadge />}
           </h3>
           {subtitle && (

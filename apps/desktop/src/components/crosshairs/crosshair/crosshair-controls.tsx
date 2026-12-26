@@ -40,11 +40,11 @@ export function CrosshairControls({
   return (
     <div className='space-y-6'>
       <div className='space-y-4'>
-        <h3 className='font-semibold'>Crosshair Settings</h3>
+        <h3 className='font-semibold'>조준선 설정</h3>
 
         <div className='space-y-2'>
           <div className='flex justify-between items-center'>
-            <Label htmlFor='gap-slider'>Gap</Label>
+            <Label htmlFor='gap-slider'>간격</Label>
             <Input
               type='number'
               value={config.gap}
@@ -69,7 +69,7 @@ export function CrosshairControls({
 
         <div className='space-y-2'>
           <div className='flex justify-between items-center'>
-            <Label htmlFor='width-slider'>Width</Label>
+            <Label htmlFor='width-slider'>너비</Label>
             <Input
               type='number'
               value={config.width}
@@ -94,7 +94,7 @@ export function CrosshairControls({
 
         <div className='space-y-2'>
           <div className='flex justify-between items-center'>
-            <Label htmlFor='height-slider'>Height</Label>
+            <Label htmlFor='height-slider'>높이</Label>
             <Input
               type='number'
               value={config.height}
@@ -119,7 +119,7 @@ export function CrosshairControls({
 
         <div className='space-y-2'>
           <div className='flex justify-between items-center'>
-            <Label htmlFor='pip-opacity-slider'>Pip Opacity</Label>
+            <Label htmlFor='pip-opacity-slider'>막대 불투명도</Label>
             <Input
               type='number'
               value={config.pipOpacity}
@@ -146,7 +146,7 @@ export function CrosshairControls({
 
         <div className='space-y-2'>
           <div className='flex justify-between items-center'>
-            <Label htmlFor='dot-opacity-slider'>Dot Opacity</Label>
+            <Label htmlFor='dot-opacity-slider'>점 불투명도</Label>
             <Input
               type='number'
               value={config.dotOpacity}
@@ -174,7 +174,7 @@ export function CrosshairControls({
         <div className='space-y-2'>
           <div className='flex justify-between items-center'>
             <Label htmlFor='dot-outline-opacity-slider'>
-              Dot Outline Opacity
+              점 외곽선 불투명도
             </Label>
             <Input
               type='number'
@@ -204,7 +204,7 @@ export function CrosshairControls({
       </div>
 
       <div className='space-y-4'>
-        <h3 className='text-lg font-semibold'>Color</h3>
+        <h3 className='text-lg font-semibold'>색상</h3>
         <ColorPicker
           color={config.color}
           onChange={(color) => updateConfig({ color })}
@@ -212,7 +212,7 @@ export function CrosshairControls({
       </div>
 
       <div className='space-y-4'>
-        <h3 className='text-lg font-semibold'>Options</h3>
+        <h3 className='text-lg font-semibold'>옵션</h3>
 
         <div className='flex items-center space-x-2'>
           <Checkbox
@@ -223,7 +223,7 @@ export function CrosshairControls({
             }
           />
           <Label htmlFor='pip-border' className='cursor-pointer'>
-            Show pip border
+            막대 테두리 표시
           </Label>
         </div>
 
@@ -236,12 +236,12 @@ export function CrosshairControls({
             }
           />
           <Label htmlFor='pip-gap-static' className='cursor-pointer'>
-            Static pip gap
+            막대 간격 고정
           </Label>
         </div>
 
         <div className='space-y-2'>
-          <Label htmlFor='hero-select'>Hero</Label>
+          <Label htmlFor='hero-select'>영웅</Label>
           <Select
             value={config.hero}
             onValueChange={(hero: HerosWithCrosshairOverrides) =>
@@ -251,7 +251,7 @@ export function CrosshairControls({
               <SelectValue />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value='Default'>Default</SelectItem>
+              <SelectItem value='Default'>기본</SelectItem>
               {CROSSHAIR_OVERRIDE_HEROES.map((hero) => (
                 <SelectItem key={hero} value={hero}>
                   <span className='flex items-center gap-2'>

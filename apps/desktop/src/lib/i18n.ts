@@ -1,4 +1,6 @@
 /** biome-ignore-all lint/style/noExportedImports: Allowed for i18n */
+import { setDefaultOptions } from "date-fns";
+import { ko } from "date-fns/locale/ko";
 import i18n from "i18next";
 import LanguageDetector from "i18next-browser-languagedetector";
 import { initReactI18next } from "react-i18next";
@@ -43,6 +45,19 @@ const LEGACY_LANGUAGE_MIGRATION: Record<string, string> = {
   gsw: "de-CH",
   "gsw-CH": "de-CH",
 };
+
+// 한글판: 처음 한 번은 한국어로 시작한다. 한국어 Windows가 알려 주는 "ko"는
+// supportedLngs에 없어 영어로 시작하고, 그 "en"이 그대로 저장되기 때문이다.
+// 그 뒤에는 사용자가 고른 언어를 따른다.
+const KOREAN_EDITION_STORAGE_KEY = "koEditionLanguageApplied";
+
+if (
+  typeof localStorage !== "undefined" &&
+  !localStorage.getItem(KOREAN_EDITION_STORAGE_KEY)
+) {
+  localStorage.setItem(LANGUAGE_STORAGE_KEY, "ko-KR");
+  localStorage.setItem(KOREAN_EDITION_STORAGE_KEY, "1");
+}
 
 if (typeof localStorage !== "undefined") {
   const stored = localStorage.getItem(LANGUAGE_STORAGE_KEY);
@@ -147,5 +162,12 @@ i18n
       caches: ["localStorage"],
     },
   });
+
+// 한국어 화면에서는 "3 months 전" 대신 "3개월 전"처럼 날짜도 한국어로 표시한다.
+const applyDateLocale = (language: string | undefined) =>
+  setDefaultOptions({ locale: language?.startsWith("ko") ? ko : undefined });
+
+applyDateLocale(i18n.language);
+i18n.on("languageChanged", applyDateLocale);
 
 export default i18n;

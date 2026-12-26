@@ -74,7 +74,7 @@ export const parseFilterDate = (date: string): Date | undefined =>
 /** Formats a date filter date for display, e.g. "Sep 1, 2026". */
 export const formatFilterDate = (date: string): string => {
   const parsed = parseFilterDate(date);
-  return parsed ? format(parsed, "MMM d, yyyy") : "";
+  return parsed ? format(parsed, "PP") : "";
 };
 
 // A `[after, before)` range in unix seconds; `null` leaves that side open.

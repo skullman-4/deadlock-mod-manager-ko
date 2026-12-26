@@ -237,12 +237,12 @@ export const Titlebar = () => {
         markFeatureUsed("mods-folder-shortcut");
         return handleOpenModsFolder();
       },
-      description: "Open Mods Folder",
+      description: "모드 폴더 열기",
     },
     {
       key: "Ctrl+Shift+G",
       handler: handleOpenGameFolder,
-      description: "Open Game Folder",
+      description: "게임 폴더 열기",
     },
     {
       key: "Ctrl+Shift+M",
@@ -254,126 +254,126 @@ export const Titlebar = () => {
           toast.error(t("common.failedToOpenFolder"));
         }
       },
-      description: "Open Mods Store",
+      description: "모드 저장 폴더 열기",
     },
     {
       key: "Ctrl+,",
       handler: handleSettings,
-      description: "Open Settings",
+      description: "설정 열기",
     },
     {
       key: "Ctrl+R",
       handler: handleReload,
-      description: "Reload Application",
+      description: "앱 새로 고침",
     },
     {
       key: "F11",
       handler: handleToggleFullscreen,
-      description: "Toggle Fullscreen",
+      description: "전체 화면 전환",
     },
     {
       key: "Ctrl+=",
       handler: handleZoomIn,
-      description: "Zoom In",
+      description: "확대",
     },
     {
       key: "Ctrl+-",
       handler: handleZoomOut,
-      description: "Zoom Out",
+      description: "축소",
     },
     {
       key: "Ctrl+0",
       handler: handleResetZoom,
-      description: "Reset Zoom",
+      description: "확대/축소 초기화",
     },
     {
       key: "Alt+F4",
       handler: handleExit,
-      description: "Exit Application",
+      description: "앱 종료",
     },
   ]);
 
   const menuItems: MenuGroup[] = [
     {
-      label: "File",
+      label: "파일",
       items: [
         {
-          label: "Open Mods Folder",
+          label: "모드 폴더 열기",
           action: handleOpenModsFolder,
           shortcut: "Ctrl+M",
         },
         {
-          label: "Open Game Folder",
+          label: "게임 폴더 열기",
           action: handleOpenGameFolder,
           shortcut: "Ctrl+Shift+G",
         },
         { separator: true, label: "" },
         {
-          label: "Settings",
+          label: "설정",
           action: handleSettings,
           shortcut: "Ctrl+,",
         },
         { separator: true, label: "" },
         {
-          label: "Check for Updates",
+          label: "업데이트 확인",
           action: handleCheckForUpdates,
         },
         {
-          label: "Exit",
+          label: "종료",
           action: handleExit,
           shortcut: "Alt+F4",
         },
       ],
     },
     {
-      label: "View",
+      label: "보기",
       items: [
         {
-          label: "Reload",
+          label: "새로 고침",
           action: handleReload,
           shortcut: "Ctrl+R",
         },
         {
-          label: "Toggle Fullscreen",
+          label: "전체 화면 전환",
           action: handleToggleFullscreen,
           shortcut: "F11",
         },
         { separator: true, label: "" },
         {
-          label: "Zoom In",
+          label: "확대",
           action: handleZoomIn,
           shortcut: "Ctrl+=",
         },
         {
-          label: "Zoom Out",
+          label: "축소",
           action: handleZoomOut,
           shortcut: "Ctrl+-",
         },
         {
-          label: "Reset Zoom",
+          label: "확대/축소 초기화",
           action: handleResetZoom,
           shortcut: "Ctrl+0",
         },
       ],
     },
     {
-      label: "Help",
+      label: "도움말",
       items: [
         {
-          label: "Open Documentation",
+          label: "문서 열기",
           action: handleDocumentation,
         },
         {
-          label: "Ask for help",
+          label: "도움 요청",
           action: handleAskForHelp,
         },
         {
-          label: "Report issue or bug",
+          label: "문제 또는 버그 신고",
           action: handleReportIssue,
         },
         { separator: true, label: "" },
         {
-          label: "About",
+          label: "정보",
           action: handleAbout,
         },
       ],

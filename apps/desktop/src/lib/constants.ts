@@ -1,3 +1,5 @@
+import i18next from "i18next";
+
 export const APP_NAME = "Deadlock Mod Manager";
 export const GITHUB_REPO =
   "https://github.com/deadlock-mod-manager/deadlock-mod-manager";
@@ -81,6 +83,15 @@ export function getModCategoryLabelKey(category: string): string | null {
 }
 
 export function getModCategoryDisplayName(category: string): string {
+  const labelKey = getModCategoryLabelKey(category);
+  const translated =
+    labelKey && i18next.isInitialized
+      ? i18next.t(`modCategories.${labelKey}`, { defaultValue: "" })
+      : "";
+  return translated || getModCategoryEnglishName(category);
+}
+
+function getModCategoryEnglishName(category: string): string {
   switch (category) {
     case ModCategory.MAPS:
       return "Maps";

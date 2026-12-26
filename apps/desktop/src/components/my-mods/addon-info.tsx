@@ -13,10 +13,10 @@ export const AddonInfo = ({ addon, isIdentified }: AddonInfoProps) => {
       return (
         <div className='space-y-1'>
           <p className='text-xs text-foreground font-medium'>
-            Downloaded Mod (ID: {addon.remoteId})
+            다운로드한 모드 (ID: {addon.remoteId})
           </p>
           <p className='text-xs text-muted-foreground'>
-            Currently disabled - ready to enable
+            현재 비활성화됨 - 활성화할 수 있음
           </p>
         </div>
       );
@@ -28,8 +28,8 @@ export const AddonInfo = ({ addon, isIdentified }: AddonInfoProps) => {
           {addon.matchInfo?.modName}
         </p>
         <p className='text-xs text-muted-foreground'>
-          {addon.matchInfo?.modAuthor && `by ${addon.matchInfo.modAuthor} • `}
-          {addon.matchInfo?.certainty}% match
+          {addon.matchInfo?.modAuthor && `제작: ${addon.matchInfo.modAuthor} • `}
+          {addon.matchInfo?.certainty}% 일치
         </p>
       </div>
     );
@@ -39,7 +39,7 @@ export const AddonInfo = ({ addon, isIdentified }: AddonInfoProps) => {
     <div className='space-y-2'>
       <p className='text-xs text-muted-foreground'>
         {(addon.vpkParsed.fingerprint.fileSize / 1024 / 1024).toFixed(1)} MB •{" "}
-        {addon.vpkParsed.fingerprint.fileCount} files
+        파일 {addon.vpkParsed.fingerprint.fileCount}개
       </p>
       {addon.vpkParsed.entries && addon.vpkParsed.entries.length > 0 && (
         <VpkEntriesDisplay entries={addon.vpkParsed.entries} />

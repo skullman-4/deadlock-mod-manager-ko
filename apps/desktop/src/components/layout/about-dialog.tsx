@@ -45,7 +45,7 @@ export const AboutDialog = () => {
         <DialogTitle className='flex flex-col items-center gap-2 pt-2'>
           {APP_NAME}
           <span className='flex gap-1 font-medium font-mono text-xs'>
-            Version {version}
+            버전 {version}
             <span className='font-medium font-sans text-gray-400'>
               {"("}
               <button
@@ -73,7 +73,7 @@ export const AboutDialog = () => {
           <div>{t("about.description")}</div>
 
           <div className='text-muted-foreground text-xs'>
-            Project created and maintained by{" "}
+            프로젝트 제작 및 관리:{" "}
             <button
               className='cursor-pointer font-medium text-primary hover:underline'
               onClick={() => openUrl("https://x.com/stormix_dev")}

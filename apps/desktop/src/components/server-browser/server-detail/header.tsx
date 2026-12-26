@@ -68,7 +68,7 @@ const ServerDetailHeader = ({
           </div>
         </div>
         <Button
-          aria-label='Close'
+          aria-label='닫기'
           className='size-8 shrink-0'
           onClick={onClose}
           size='icon'

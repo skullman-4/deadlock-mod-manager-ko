@@ -65,9 +65,9 @@ const ModSummary = ({ mod }: { mod: LocalMod }) => (
         className='truncate font-medium text-sm'>
         {mod.name}
       </p>
-      {mod.isAudio && <Badge variant='secondary'>Audio</Badge>}
+      {mod.isAudio && <Badge variant='secondary'>오디오</Badge>}
       {mod.remoteUrl?.startsWith("local://") && (
-        <Badge variant='outline'>Custom</Badge>
+        <Badge variant='outline'>커스텀</Badge>
       )}
     </div>
     {mod.author && (

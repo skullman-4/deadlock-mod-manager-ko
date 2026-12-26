@@ -381,7 +381,7 @@ export const ProfileManagerDialog = ({
                   onClick={() => toggleProfileExpanded(profile.id)}
                   className='flex items-center gap-1 text-xs text-primary hover:text-primary/80 transition-colors cursor-pointer'>
                   <span>
-                    {expandedProfiles.has(profile.id) ? "Hide" : "Show"}
+                    {expandedProfiles.has(profile.id) ? "숨기기" : "표시"}
                   </span>
                   {expandedProfiles.has(profile.id) ? (
                     <ChevronUp className='w-3 h-3' />

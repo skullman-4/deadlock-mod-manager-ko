@@ -18,7 +18,7 @@ export const ModDescription = ({ description }: ModDescriptionProps) => {
   return (
     <Card className='shadow-none [contain:layout_style_paint]'>
       <CardHeader>
-        <CardTitle>Description</CardTitle>
+        <CardTitle>설명</CardTitle>
       </CardHeader>
       <CardContent>
         <GameBananaMarkup

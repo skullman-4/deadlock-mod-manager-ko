@@ -87,7 +87,7 @@ const AudioPlayerPreview = ({
               className={cn("h-4 w-4", variant === "compact" && "ml-0.5")}
             />
           )}
-          {variant !== "compact" && (isPlaying ? "Pause" : "Preview")}
+          {variant !== "compact" && (isPlaying ? "일시정지" : "미리 듣기")}
         </Button>
       </div>
     </div>

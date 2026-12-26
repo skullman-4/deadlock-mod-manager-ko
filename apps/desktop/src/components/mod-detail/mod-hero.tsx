@@ -48,9 +48,11 @@ export const ModHero = ({
           <h1 className='font-bold text-3xl text-primary'>
             {mod.name} <ModUpdateBadge mod={mod} hasUpdate={hasUpdate} />
           </h1>
-          <p className='mt-2 text-primary/80'>{mod.category}</p>
+          <p className='mt-2 text-primary/80'>
+            {getModCategoryDisplayName(mod.category)}
+          </p>
           <Badge className='mt-2' variant='secondary'>
-            Audio Mod
+            오디오 모드
           </Badge>
         </div>
       </div>

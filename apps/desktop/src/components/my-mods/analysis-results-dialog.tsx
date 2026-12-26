@@ -84,16 +84,16 @@ export const AnalysisResultsDialog = ({
           <Tabs defaultValue='all' className='flex-1 flex flex-col min-h-0'>
             <TabsList className='grid w-full grid-cols-4 shrink-0'>
               <TabsTrigger value='all'>
-                All ({result.addons.length})
+                전체 ({result.addons.length})
               </TabsTrigger>
               <TabsTrigger value='identified'>
-                Identified ({identifiedAddons.length})
+                확인됨 ({identifiedAddons.length})
               </TabsTrigger>
               <TabsTrigger value='unknown'>
-                Unknown ({unknownAddons.length})
+                알 수 없음 ({unknownAddons.length})
               </TabsTrigger>
               <TabsTrigger value='errors'>
-                Errors ({errorAddons.length})
+                오류 ({errorAddons.length})
               </TabsTrigger>
             </TabsList>
 

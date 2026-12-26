@@ -78,7 +78,7 @@ export const GridModCard = memo(function GridModCard({
       setDeleting(true);
       await uninstall(mod, true);
     } catch (error) {
-      toast.error(`Failed to remove mod: ${getErrorMessage(error)}`);
+      toast.error(`모드를 제거하지 못했습니다: ${getErrorMessage(error)}`);
     } finally {
       setDeleting(false);
     }
@@ -122,7 +122,7 @@ export const GridModCard = memo(function GridModCard({
               <div className='flex h-48 w-full items-center justify-center rounded-t-xl bg-secondary'>
                 <div className='text-center text-foreground/60'>
                   <div className='mx-auto mb-2 h-12 w-12' />
-                  <p className='text-sm'>No preview available</p>
+                  <p className='text-sm'>미리보기가 없습니다</p>
                 </div>
               </div>
             )}

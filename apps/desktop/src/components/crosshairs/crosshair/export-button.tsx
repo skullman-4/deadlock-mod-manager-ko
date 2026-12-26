@@ -28,12 +28,12 @@ export function ExportButton({
       {copied ? (
         <>
           <Check className='w-4 h-4 mr-2' />
-          Copied!
+          복사했습니다!
         </>
       ) : (
         <>
           <Copy className='w-4 h-4 mr-2' />
-          Copy Config
+          설정 복사
         </>
       )}
     </Button>
@@ -61,12 +61,12 @@ export function ShareButton({ config, className }: Readonly<ShareButtonProps>) {
       {copied ? (
         <>
           <Check className='w-4 h-4 mr-2' />
-          Link Copied!
+          링크를 복사했습니다!
         </>
       ) : (
         <>
           <Share2 className='w-4 h-4 mr-2' />
-          Share URL
+          URL 공유
         </>
       )}
     </Button>

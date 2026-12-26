@@ -85,7 +85,7 @@ export const BrowseByHeroRail = () => {
         </h3>
         <div className='flex items-center gap-1'>
           <Button
-            aria-label='Scroll left'
+            aria-label='왼쪽으로 스크롤'
             className='size-8'
             onClick={() => scrollBy(-SCROLL_AMOUNT)}
             size='icon'
@@ -93,7 +93,7 @@ export const BrowseByHeroRail = () => {
             <CaretLeftIcon className='size-4' />
           </Button>
           <Button
-            aria-label='Scroll right'
+            aria-label='오른쪽으로 스크롤'
             className='size-8'
             onClick={() => scrollBy(SCROLL_AMOUNT)}
             size='icon'

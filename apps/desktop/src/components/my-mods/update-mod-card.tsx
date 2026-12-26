@@ -71,7 +71,7 @@ export const UpdateModCard = ({
         />
       ) : (
         <div className='h-20 w-20 rounded bg-secondary flex items-center justify-center'>
-          <span className='text-xs text-muted-foreground'>No image</span>
+          <span className='text-xs text-muted-foreground'>이미지 없음</span>
         </div>
       )}
 

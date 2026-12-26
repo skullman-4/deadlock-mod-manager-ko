@@ -22,10 +22,10 @@ export const useAuth = () => {
       await oidcSignOut();
       queryClient.invalidateQueries({ queryKey: ["oidc-session"] });
       queryClient.invalidateQueries({ queryKey: ["feature-flags"] });
-      toast.success("Logged out successfully");
+      toast.success("로그아웃했습니다");
     } catch (error) {
       logger.withError(error).error("Failed to logout");
-      toast.error("Failed to logout");
+      toast.error("로그아웃하지 못했습니다");
     }
   }, [oidcSignOut, queryClient]);
 

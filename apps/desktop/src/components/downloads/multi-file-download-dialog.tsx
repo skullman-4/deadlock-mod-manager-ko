@@ -160,11 +160,11 @@ export function MultiFileDownloadDialog({
                     : null;
                 const timestampTooltip = file.updatedAt
                   ? t("downloads.updatedAt", {
-                      date: format(file.updatedAt, "dd-MM-yyyy HH:mm"),
+                      date: format(file.updatedAt, "yyyy-MM-dd HH:mm"),
                     })
                   : file.createdAt
                     ? t("downloads.createdAt", {
-                        date: format(file.createdAt, "dd-MM-yyyy HH:mm"),
+                        date: format(file.createdAt, "yyyy-MM-dd HH:mm"),
                       })
                     : null;
 

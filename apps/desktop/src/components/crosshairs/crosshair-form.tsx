@@ -505,7 +505,7 @@ export const CrosshairForm = () => {
               variant='outline'
               icon={<RotateCcwIcon className='h-4 w-4' />}
               onClick={() => form.reset()}>
-              Reset Crosshair
+              조준선 초기화
             </Button>
           </div>
           <div className='flex gap-2 justify-end'>

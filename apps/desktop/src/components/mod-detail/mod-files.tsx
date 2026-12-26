@@ -73,7 +73,7 @@ export const ModFiles = ({
                       {file.name}{" "}
                       <DateDisplay
                         date={file.createdAt}
-                        prefix='added'
+                        prefix='추가'
                         className='text-xs text-muted-foreground'
                       />
                     </span>

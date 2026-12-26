@@ -125,19 +125,16 @@ export const AddAddonDialog = ({
             <div className='flex items-start gap-2'>
               <AlertTriangle className='w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5' />
               <div className='text-xs text-amber-800 dark:text-amber-200'>
-                <p className='font-medium mb-1'>Custom Mod Warning</p>
+                <p className='font-medium mb-1'>커스텀 모드 주의</p>
                 <p>
-                  This mod is already installed in your game directory. If you
-                  disable it later, you won't be able to re-install it
-                  automatically since it's not from our database. You would need
-                  to manually re-add it.
+                  이 모드는 이미 게임 폴더에 설치되어 있습니다. 데이터베이스에 없는 모드라서 나중에 비활성화하면 자동으로 다시 설치할 수 없으며, 직접 다시 추가해야 합니다.
                 </p>
               </div>
             </div>
           </div>
 
           <div className='rounded-md bg-muted p-3 text-xs'>
-            <span className='font-medium'>Source:</span> {addon.fileName}
+            <span className='font-medium'>출처:</span> {addon.fileName}
           </div>
         </div>
 

@@ -107,30 +107,29 @@ const AuthModal = ({ prominent = false }: { prominent?: boolean }) => {
           {step === "redirecting" && (
             <>
               <DialogHeader>
-                <DialogTitle>Signing In</DialogTitle>
+                <DialogTitle>로그인 중</DialogTitle>
                 <DialogDescription>
-                  Opening your browser to sign in...
+                  로그인할 브라우저를 여는 중...
                 </DialogDescription>
               </DialogHeader>
               <div className='flex flex-col items-center gap-4 py-8'>
                 <div className='flex items-center gap-3 text-muted-foreground'>
                   <LoaderIcon className='size-5 animate-spin' />
-                  <span>Waiting for authentication...</span>
+                  <span>인증을 기다리는 중...</span>
                 </div>
                 <p className='text-center text-sm text-muted-foreground'>
-                  Complete the sign-in process in your browser. This dialog will
-                  update automatically.
+                  브라우저에서 로그인을 마치세요. 이 창은 자동으로 바뀝니다.
                 </p>
               </div>
               <DialogFooter>
                 <Button variant='outline' onClick={handleClose}>
-                  Cancel
+                  취소
                 </Button>
                 <Button
                   variant='ghost'
                   onClick={() => setStep("code-entry")}
                   icon={<ExternalLinkIcon className='size-4' />}>
-                  Enter Code Manually
+                  코드 직접 입력
                 </Button>
               </DialogFooter>
             </>
@@ -139,10 +138,9 @@ const AuthModal = ({ prominent = false }: { prominent?: boolean }) => {
           {step === "code-entry" && (
             <>
               <DialogHeader>
-                <DialogTitle>Enter Authentication Code</DialogTitle>
+                <DialogTitle>인증 코드 입력</DialogTitle>
                 <DialogDescription>
-                  Copy the code shown in your browser after signing in and paste
-                  it below.
+                  로그인한 뒤 브라우저에 표시된 코드를 복사해 아래에 붙여넣으세요.
                 </DialogDescription>
               </DialogHeader>
               <div className='grid gap-4 py-4'>

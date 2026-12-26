@@ -217,7 +217,7 @@ const Mod = () => {
       setDeleting(true);
       await uninstall(localMod, true);
     } catch (error) {
-      toast.error(`Failed to remove mod: ${getErrorMessage(error)}`);
+      toast.error(`모드를 제거하지 못했습니다: ${getErrorMessage(error)}`);
     } finally {
       setDeleting(false);
     }

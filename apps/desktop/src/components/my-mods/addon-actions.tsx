@@ -22,7 +22,7 @@ export const AddonActions = ({
     return (
       <>
         <Badge variant='default' className='bg-green-600 hover:bg-green-700'>
-          Auto-Added to Library
+          라이브러리에 자동 추가됨
         </Badge>
         <ExternalLink
           className='w-4 h-4 text-muted-foreground hover:text-foreground cursor-pointer'
@@ -35,7 +35,7 @@ export const AddonActions = ({
   if (isAlreadyInLibrary) {
     return (
       <Badge variant='secondary' className='h-7 text-xs'>
-        Added to Library
+        라이브러리에 추가됨
       </Badge>
     );
   }
@@ -47,7 +47,7 @@ export const AddonActions = ({
       onClick={() => onAddToLibrary?.(addon)}
       className='h-7 text-xs'>
       <Plus className='w-3 h-3 mr-1' />
-      Add to Library
+      라이브러리에 추가
     </Button>
   );
 };

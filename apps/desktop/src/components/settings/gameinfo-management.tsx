@@ -156,7 +156,7 @@ const GameInfoManagement = () => {
       await refetch();
       toast.success(t("game.backupCreatedSuccess"));
     } catch (error) {
-      toast.error(`Failed to create backup: ${getErrorMessage(error)}`);
+      toast.error(`백업을 만들지 못했습니다: ${getErrorMessage(error)}`);
     } finally {
       setIsOperating(false);
     }
@@ -173,7 +173,7 @@ const GameInfoManagement = () => {
       await refetch();
       toast.success(t("game.restoreSuccess"));
     } catch (error) {
-      toast.error(`Failed to restore backup: ${getErrorMessage(error)}`);
+      toast.error(`백업을 복원하지 못했습니다: ${getErrorMessage(error)}`);
     } finally {
       setIsOperating(false);
     }
@@ -195,7 +195,7 @@ const GameInfoManagement = () => {
       await refetch();
       toast.success(t("game.validationPassed"));
     } catch (error) {
-      toast.error(`Validation failed: ${getErrorMessage(error)}`);
+      toast.error(`검증하지 못했습니다: ${getErrorMessage(error)}`);
     } finally {
       setIsOperating(false);
     }
@@ -207,7 +207,7 @@ const GameInfoManagement = () => {
       await invoke("open_gameinfo_editor");
       toast.success(t("game.openedInEditor"));
     } catch (error) {
-      toast.error(`Failed to open editor: ${getErrorMessage(error)}`);
+      toast.error(`편집기를 열지 못했습니다: ${getErrorMessage(error)}`);
     } finally {
       setIsOperating(false);
     }
@@ -233,7 +233,7 @@ const GameInfoManagement = () => {
   return (
     <div className='space-y-6'>
       <div className='rounded-lg border bg-card p-4'>
-        <h4 className='mb-3 font-medium text-sm'>Current Status</h4>
+        <h4 className='mb-3 font-medium text-sm'>현재 상태</h4>
         <div className='flex flex-wrap items-center gap-4'>
           {statusInfo?.map((item) => {
             const Icon = item.icon;
@@ -255,12 +255,12 @@ const GameInfoManagement = () => {
                 </TooltipTrigger>
                 <TooltipContent>
                   <p>
-                    {item.label === "Syntax" &&
-                      "Whether the gameinfo.gi file has valid syntax"}
-                    {item.label === "Backup" &&
-                      "Status of the backup file integrity"}
-                    {item.label === "Modifications" &&
-                      "How the file was last modified"}
+                    {item.label === t("settings.syntax") &&
+                      "gameinfo.gi 파일의 구문이 올바른지 나타냅니다"}
+                    {item.label === t("settings.backup") &&
+                      "백업 파일이 온전한지 나타냅니다"}
+                    {item.label === t("settings.modifications") &&
+                      "파일이 마지막으로 어떻게 변경되었는지 나타냅니다"}
                   </p>
                 </TooltipContent>
               </Tooltip>
@@ -273,12 +273,11 @@ const GameInfoManagement = () => {
             <div className='flex items-center gap-2'>
               <AlertTriangle className='h-4 w-4 text-yellow-600' />
               <span className='font-medium text-sm text-yellow-800 dark:text-yellow-200'>
-                External modification detected
+                외부에서 변경된 것을 감지했습니다
               </span>
             </div>
             <p className='mt-1 text-xs text-yellow-700 dark:text-yellow-300'>
-              The gameinfo.gi file has been modified by another tool. Consider
-              creating a backup before making changes.
+              gameinfo.gi 파일이 다른 도구로 변경되었습니다. 변경하기 전에 백업을 만드는 것이 좋습니다.
             </p>
           </div>
         )}

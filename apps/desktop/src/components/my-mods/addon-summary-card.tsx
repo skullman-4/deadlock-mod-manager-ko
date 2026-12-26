@@ -42,12 +42,12 @@ export const AddonSummaryCard = ({
           <div>
             <p className='font-medium text-sm'>{addon.fileName}</p>
             <p className='text-xs text-muted-foreground'>
-              Failed to parse VPK file
+              VPK 파일을 읽지 못했습니다
             </p>
           </div>
         </div>
         <Badge variant='secondary' className='shrink-0 mt-0.5'>
-          Error
+          오류
         </Badge>
       </div>
     );

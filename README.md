@@ -1,3 +1,33 @@
+# Deadlock Mod Manager 비공식 한글판
+
+> [!IMPORTANT]
+> **공식 배포판이 아닙니다.** [Deadlock Mod Manager](https://github.com/deadlock-mod-manager/deadlock-mod-manager) v2.3.0을 한국어로 번역해 다시 빌드한 개인 수정판입니다. 원 개발팀과 Valve는 이 수정판과 관련이 없으니, 한글판에서 생긴 문제는 원 개발팀이 아니라 이 저장소의 Issues에 남겨 주세요.
+
+**This is an unofficial Korean build.** It is a modified version of Deadlock Mod Manager v2.3.0, changed on 2026-12-27. For the official app, see the [upstream repository](https://github.com/deadlock-mod-manager/deadlock-mod-manager).
+
+### 바뀐 점
+
+- 한국어 번역 파일(`apps/desktop/src/locales/ko-KR.json`)의 빠진 문구를 모두 채우고 기존 번역을 다듬었습니다.
+- 번역 파일을 거치지 않고 코드에 직접 적혀 있던 영어 문구를 한국어로 바꿨습니다. 그래서 앱에서 다른 언어를 골라도 이 문구들은 한국어로 나옵니다.
+- 날짜와 모드 분류 이름을 한국어로 표시합니다.
+- 처음 켤 때 한국어로 시작합니다. 언어는 설정에서 언제든 바꿀 수 있습니다.
+- 그 밖의 기능은 바꾸지 않았습니다.
+
+### 알아 둘 점
+
+- 실행 파일에 코드 서명이 없어 Windows SmartScreen 경고가 뜰 수 있습니다. 릴리스에 적힌 SHA-256 값으로 파일을 확인할 수 있습니다.
+- 앱에서 공식 업데이트를 설치하면 공식 버전으로 바뀌고 한글판은 사라집니다.
+- 모드 이름과 설명, 영웅 이름, 일부 오류 메시지는 영어로 나옵니다.
+- 번역은 AI의 도움을 받아 만들었습니다. 어색한 문구는 Issues로 알려 주세요.
+
+### 라이선스
+
+원본과 같은 [GPL-3.0](LICENSE.md)으로 배포합니다. 배포한 실행 파일의 소스는 이 브랜치에 있습니다.
+
+---
+
+아래는 원본 README입니다.
+
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
 
 <a id="readme-top"></a>

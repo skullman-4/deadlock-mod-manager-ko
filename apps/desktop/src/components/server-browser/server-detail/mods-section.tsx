@@ -48,7 +48,7 @@ const ServerDetailModsSection = ({
                   <span className='truncate'>{label}</span>
                   {url && (
                     <a
-                      aria-label={`Open ${label}`}
+                      aria-label={`${label} 열기`}
                       className='shrink-0 text-muted-foreground hover:text-foreground'
                       href={url}
                       rel='noreferrer noopener'

@@ -43,11 +43,11 @@ fn build_tray(app: &AppHandle) -> tauri::Result<()> {
   let show = MenuItem::with_id(
     app,
     MENU_SHOW,
-    "Show Deadlock Mod Manager",
+    "Deadlock Mod Manager 열기",
     true,
     None::<&str>,
   )?;
-  let quit_item = MenuItem::with_id(app, MENU_QUIT, "Quit", true, None::<&str>)?;
+  let quit_item = MenuItem::with_id(app, MENU_QUIT, "종료", true, None::<&str>)?;
   let menu = Menu::with_items(app, &[&show, &quit_item])?;
 
   let mut builder = TrayIconBuilder::with_id(TRAY_ID)

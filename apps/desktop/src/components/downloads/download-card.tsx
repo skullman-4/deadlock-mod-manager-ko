@@ -170,7 +170,7 @@ const DownloadCard = ({ download }: DownloadCardProps) => {
 
   return (
     <Card
-      aria-label={`Open ${download.name}`}
+      aria-label={`${download.name} 열기`}
       className={cn(
         "group cursor-pointer p-5 transition-all duration-200",
         "hover:-translate-y-px hover:border-primary/40",
